@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML5, CSS3, JavaScript, JSON, API, fetch, Promise, лабораторна робота №6">
+    <meta name="description" content="Лабораторна робота №6 з дисципліни Основи Front-end технологій. Отримання даних у форматі JSON із зовнішнього API за допомогою fetch і Promise.">
+    <title>Александров І. А., ІМ-43, ЛР №6, Варіант 6</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Випадковий користувач</h1>
+      <button type="button" id="load-user-btn" class="load-btn">Отримати дані</button>
+
+      <div id="status-message" class="status-message" aria-live="polite"></div>
+
+      <div id="user-card" class="user-card">
+        <div id="avatar-box" class="avatar-box"></div>
+        <dl class="user-details">
+          <dt>Ім'я:</dt>
+          <dd id="user-name"></dd>
+          <dt>Місто:</dt>
+          <dd id="user-city"></dd>
+          <dt>Країна:</dt>
+          <dd id="user-country"></dd>
+          <dt>Поштовий індекс:</dt>
+          <dd id="user-postcode"></dd>
+        </dl>
+        <div id="loader-overlay" class="loader-overlay">
+          <div class="spinner"></div>
+        </div>
+      </div>
+
+      <p id="error-box" class="error-box" role="alert"></p>
+    </main>
+  </body>
+</html>
